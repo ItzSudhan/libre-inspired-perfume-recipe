@@ -24,7 +24,7 @@ Atlas cedarwood oil 0.15 g
 Ambergris accord (Ambroxan 10%) 0.25 g
 
 Perfumer's alcohol 5.70 g
-Total 7.50 g (24% oils, eau de parfum strength)
+Total 7.50 g (24% oils, rich parfum strength)
 
 1. Tare the bottle. Weigh in base, then heart, then top.
 2. Add the alcohol, cap and swirl 30 seconds.
