@@ -7,12 +7,13 @@ ENTRY = """Lavender Liberty: inspired by Libre (not the original formula)
 One 10 ml spray bottle. Weigh on a 0.01 g scale.
 
 TOP
-Lavender oil (carries into the heart) 0.30 g
+Lavender oil 0.15 g
 Mandarin oil 0.20 g
 Petitgrain oil 0.10 g
 Blackcurrant bud absolute, 10% dilution 0.10 g
 
 HEART
+Lavender oil 0.15 g
 Orange blossom absolute 0.10 g
 Jasmine absolute, 10% dilution 0.15 g
 
