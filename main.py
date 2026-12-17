@@ -7,7 +7,7 @@ ENTRY = """Lavender Liberty: inspired by Libre (not the original formula)
 One 10 ml spray bottle. Weigh on a 0.01 g scale.
 
 TOP
-Lavender oil 0.30 g
+Lavender oil (carries into the heart) 0.30 g
 Mandarin oil 0.20 g
 Petitgrain oil 0.10 g
 Blackcurrant bud absolute, 10% dilution 0.10 g
@@ -23,12 +23,13 @@ Atlas cedarwood oil 0.15 g
 Ambergris accord (Ambroxan 10%) 0.25 g
 
 Perfumer's alcohol 5.70 g
+Total 7.50 g (24% oils, eau de parfum strength)
 
-1. Weigh base, then heart, then top into the bottle.
-2. Add the alcohol, cap and swirl.
+1. Tare the bottle. Weigh in base, then heart, then top.
+2. Add the alcohol, cap and swirl 30 seconds.
 3. Rest in a dark cupboard 2 weeks, shaking every few days.
 
-Patch test: dab on your inner forearm and wait 48 hours before wider use.
+Patch test: dab on your inner forearm and wait 48 hours. Any redness or itch, don't wear it.
 """
 
 
