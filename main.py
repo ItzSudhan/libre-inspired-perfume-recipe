@@ -6,18 +6,18 @@ LIMIT = 800
 ENTRY = """Lavender Liberty: inspired by Libre, an original blend
 One 30 ml spray bottle, eau de parfum. Every amount is 0.3 g or more, so a 0.1 g pocket scale is enough.
 
-TOP
+TOP 1.8 g
 Lavender oil 0.6 g
 Mandarin oil 0.6 g
 Petitgrain oil 0.3 g
 Blackcurrant bud absolute, 10% 0.3 g
 
-HEART
+HEART 1.2 g
 Lavender oil 0.4 g
 Orange blossom absolute, 10% 0.4 g
 Jasmine absolute, 10% 0.4 g
 
-BASE
+BASE 1.8 g
 White musk 0.6 g
 Vanilla absolute, 10% 0.5 g
 Cedarwood oil 0.4 g
